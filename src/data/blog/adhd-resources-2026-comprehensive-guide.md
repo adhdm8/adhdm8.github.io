@@ -237,7 +237,7 @@ If you're evaluating tools in 2026, prioritize AI assistance, energy tracking, a
 
 ---
 
-*Buying for someone with ADHD? See our [ADHD gift ideas guide](/posts/adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide).*
+_Buying for someone with ADHD? See our [ADHD gift ideas guide](/posts/adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide)._
 
 ### **Key Takeaways**
 

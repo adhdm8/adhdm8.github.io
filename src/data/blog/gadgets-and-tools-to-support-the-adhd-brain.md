@@ -64,7 +64,7 @@ Because the ADHD brain is **interest-driven**, it can easily be "hijacked" by th
 - **Lock Boxes:** If you cannot exert the willpower to stay off your phone, use a **physical lock box** to restrict access for certain hours of the day.
 - **App Blockers:** Use software that "shuts you out" of distracting websites or social media apps during your designated work blocks.
 
-*Shopping for someone else? See our [ADHD gift ideas guide](/posts/adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide).*
+_Shopping for someone else? See our [ADHD gift ideas guide](/posts/adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide)._
 
 ### **Conclusion**
 

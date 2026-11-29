@@ -81,7 +81,7 @@ The most appreciated ADHD gifts often target boring daily tasks: eating, cleanin
 - **A robot vacuum or cleaning-service voucher:** Handing off one chore can change a week.
 - **A good insulated water bottle:** Dehydration sneaks up when you hyperfocus.
 - **A coffee-shop or lunch gift card:** Simple, flexible, no clutter.
-- **An ADHD-friendly book:** Gabor Maté's *Scattered* is covered in our [book review](/posts/beyond-the-diagnosis-a-summary-of-gabor-mats-scattered).
+- **An ADHD-friendly book:** Gabor Maté's _Scattered_ is covered in our [book review](/posts/beyond-the-diagnosis-a-summary-of-gabor-mats-scattered).
 
 ---
 
