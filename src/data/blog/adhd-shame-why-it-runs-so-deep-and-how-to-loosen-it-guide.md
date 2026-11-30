@@ -58,10 +58,10 @@ Research on emotion regulation in ADHD links the condition with faster, stronger
 
 Guilt says "I did a bad thing", while shame says "I am a bad person". Psychologists generally treat guilt as the more useful emotion because it points at a behaviour you can repair, and shame as the more harmful one because it attacks identity and often leads to hiding.
 
-| Feeling | Inner voice                      | Typical response                   |
-| ------- | -------------------------------- | ---------------------------------- |
-| Guilt   | "I missed the deadline"          | Apologise, fix it, plan differently |
-| Shame   | "I am hopeless at everything"    | Hide, avoid, shut down              |
+| Feeling | Inner voice                   | Typical response                    |
+| ------- | ----------------------------- | ----------------------------------- |
+| Guilt   | "I missed the deadline"       | Apologise, fix it, plan differently |
+| Shame   | "I am hopeless at everything" | Hide, avoid, shut down              |
 
 This matters for ADHD because shame usually makes the next task harder. It raises the emotional stakes, which builds the **wall of awful** that blocks starting. We explain that mechanism in [ADHD wall of awful](/posts/adhd-wall-of-awful-what-it-is-and-how-to-get-past-it).
 
