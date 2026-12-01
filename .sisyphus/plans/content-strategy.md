@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-11-28 · **Published posts**: 99
+> **Last reviewed**: 2026-12-01 · **Published posts**: 100
 
 ---
 
@@ -156,6 +156,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-49 | ADHD resolution ideas | time | ADHD New Year's resolution ideas for adults; realistic goals ADHD; small habits ADHD; how to choose one resolution ADHD | ✅ 2026-11-28 |
 | P2-50 | ADHD meal planning | health | ADHD grocery shopping; why do I forget to eat ADHD; ADHD meal prep ideas; easy dinners with ADHD | ✅ 2026-11-23 |
 | P2-51 | ADHD cooking | health | why is cooking so hard with ADHD; how to start cooking dinner with ADHD; ADHD cooking tips; ADHD kitchen timers and prep | ✅ 2026-11-26 |
+| P2-52 | ADHD life admin | time | why is paperwork so hard with ADHD; why do I ignore mail and bills ADHD; ADHD admin system; how to tackle admin backlog ADHD | ✅ 2026-12-01 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -198,6 +199,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-executive-dysfunction-signs-and-strategies-guide` | ADHD executive dysfunction | time |
 | `adhd-morning-routine-for-adults-that-actually-works` | ADHD morning routine | time |
 | `adhd-wall-of-awful-what-it-is-and-how-to-get-past-it` | ADHD wall of awful | time |
+| `adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide` | ADHD life admin | time |
 | `adhd-lateness-why-youre-always-late-and-what-helps-guide` | ADHD lateness | time |
 | `adhd-decision-fatigue-why-every-choice-feels-heavy-and-what-helps-guide` | ADHD decision fatigue | time |
 | `adhd-new-years-resolutions-why-they-fail-and-goals-that-stick-guide` | ADHD New Year's resolutions | time |
