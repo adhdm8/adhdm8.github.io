@@ -164,7 +164,7 @@ Shame piling up on a task? See the [ADHD wall of awful](/posts/adhd-wall-of-awfu
 
 Procrastinating with ADHD isn't a moral failing. It's what happens when a brain that runs on interest and urgency is asked to run on "should." Work out why a task feels hard, shrink the start, borrow some outside structure, and manufacture a deadline before the panic does it for you.
 
-**Next step**: Pick the one task you've been avoiding the longest, write down its first two-minute action, and do it right now.
+**Next step**: Pick the one task you've been avoiding the longest, write down its first two-minute action, and do it right now. If it's paperwork or bills, our [ADHD life admin guide](/posts/adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide) walks through a simple system.
 
 ---
 
