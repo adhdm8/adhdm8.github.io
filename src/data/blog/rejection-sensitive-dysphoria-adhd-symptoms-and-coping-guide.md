@@ -119,6 +119,8 @@ The [Cleveland Clinic](https://my.clevelandclinic.org/health/symptoms/rejection-
 
 Fear of saying the wrong thing can also leave messages unanswered for days; see [ADHD not replying to texts](/posts/adhd-not-replying-to-texts-why-it-happens-and-how-to-fix-it-guide).
 
+RSD and shame often feed each other; our guide to [ADHD shame](/posts/adhd-shame-why-it-runs-so-deep-and-how-to-loosen-it-guide) covers how to loosen that loop.
+
 ---
 
 ### FAQ: Rejection Sensitive Dysphoria
