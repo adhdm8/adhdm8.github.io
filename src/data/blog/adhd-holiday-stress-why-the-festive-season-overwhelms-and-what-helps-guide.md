@@ -55,6 +55,8 @@ This overlaps with [ADHD impulse spending](/posts/adhd-impulse-spending-why-it-h
 4. **Pre-decide the gift:** Gift cards, a shared experience or a consumable are fine. Done beats perfect.
 5. **Add a 24-hour rule:** Put non-essential extras in the basket, then wait a day before paying.
 
+Stuck on what to buy? Our [ADHD gift ideas guide](/posts/adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide) has 25 low-effort options.
+
 ---
 
 ### How Does Holiday Overstimulation Affect ADHD?

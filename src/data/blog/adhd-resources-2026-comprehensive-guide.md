@@ -237,6 +237,8 @@ If you're evaluating tools in 2026, prioritize AI assistance, energy tracking, a
 
 ---
 
+_Buying for someone with ADHD? See our [ADHD gift ideas guide](/posts/adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide)._
+
 ### **Key Takeaways**
 
 - **AI is now table stakes** for ADHD productivity apps in 2026. Look for AI task breakdown and natural language capture.

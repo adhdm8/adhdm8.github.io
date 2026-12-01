@@ -64,6 +64,8 @@ Because the ADHD brain is **interest-driven**, it can easily be "hijacked" by th
 - **Lock Boxes:** If you cannot exert the willpower to stay off your phone, use a **physical lock box** to restrict access for certain hours of the day.
 - **App Blockers:** Use software that "shuts you out" of distracting websites or social media apps during your designated work blocks.
 
+_Shopping for someone else? See our [ADHD gift ideas guide](/posts/adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide)._
+
 ### **Conclusion**
 
 Managing ADHD is not about "trying harder" to remember; it is about **re-engineering your environment** so your brain can show what it truly knows. By using these gadgets to make time, memory, and motivation **external and physical**, you provide your brain with the "scaffolding" it needs to succeed.

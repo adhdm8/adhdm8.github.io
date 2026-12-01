@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-11-30 · **Published posts**: 100
+> **Last reviewed**: 2026-11-30 · **Published posts**: 101
 
 ---
 
@@ -156,7 +156,8 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-49 | ADHD resolution ideas | time | ADHD New Year's resolution ideas for adults; realistic goals ADHD; small habits ADHD; how to choose one resolution ADHD | ✅ 2026-11-28 |
 | P2-50 | ADHD meal planning | health | ADHD grocery shopping; why do I forget to eat ADHD; ADHD meal prep ideas; easy dinners with ADHD | ✅ 2026-11-23 |
 | P2-51 | ADHD cooking | health | why is cooking so hard with ADHD; how to start cooking dinner with ADHD; ADHD cooking tips; ADHD kitchen timers and prep | ✅ 2026-11-26 |
-| P2-52 | ADHD shame | health | why do I feel so much shame with ADHD; ADHD shame vs guilt; ADHD shame spiral; how to stop feeling ashamed with ADHD | ✅ 2026-11-30 |
+| P2-52 | ADHD gift ideas | tools | gifts for adults with ADHD; ADHD gifts for partner; fidget gifts for ADHD; best gadgets as ADHD gifts | ✅ 2026-11-29 |
+| P2-53 | ADHD shame | health | why do I feel so much shame with ADHD; ADHD shame vs guilt; ADHD shame spiral; how to stop feeling ashamed with ADHD | ✅ 2026-11-30 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -268,6 +269,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `navigating-the-road-safely-driving-with-adhd` | driving with ADHD | health |
 | `embracing-the-bionic-brain-why-life-with-adult-adhd-gets-better` | adult ADHD gets better | health |
 | `adhd-resources-2026-comprehensive-guide` | ADHD resources | tools |
+| `adhd-gift-ideas-thoughtful-gifts-for-adults-with-adhd-guide` | ADHD gift ideas | tools |
 | `best-adhd-apps-for-adults-guide` | best ADHD apps for adults | tools |
 | `navigating-the-adhd-internet-top-reliable-resources-for-adults` | reliable ADHD websites | tools |
 | `tuning-into-your-brain-top-science-backed-adhd-podcasts-and-digital-resources` | ADHD podcasts | tools |
