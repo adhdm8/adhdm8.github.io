@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-11-29 · **Published posts**: 100
+> **Last reviewed**: 2026-12-03 · **Published posts**: 101
 
 ---
 
@@ -157,6 +157,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-50 | ADHD meal planning | health | ADHD grocery shopping; why do I forget to eat ADHD; ADHD meal prep ideas; easy dinners with ADHD | ✅ 2026-11-23 |
 | P2-51 | ADHD cooking | health | why is cooking so hard with ADHD; how to start cooking dinner with ADHD; ADHD cooking tips; ADHD kitchen timers and prep | ✅ 2026-11-26 |
 | P2-52 | ADHD gift ideas | tools | gifts for adults with ADHD; ADHD gifts for partner; fidget gifts for ADHD; best gadgets as ADHD gifts | ✅ 2026-11-29 |
+| P2-53 | ADHD shame | health | why do I feel so much shame with ADHD; ADHD shame spiral; how to stop feeling ashamed of ADHD; ADHD shame vs guilt | ✅ 2026-12-03 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -261,6 +262,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-dating-why-it-feels-hard-and-how-to-date-with-adhd-guide` | ADHD dating | health |
 | `adhd-meal-planning-how-to-eat-well-without-the-overwhelm-guide` | ADHD meal planning | health |
 | `adhd-cooking-why-starting-dinner-feels-hard-and-what-helps-guide` | ADHD cooking | health |
+| `adhd-shame-why-it-sticks-and-how-to-break-the-cycle-guide` | ADHD shame | health |
 | `adhd-holiday-stress-why-the-festive-season-overwhelms-and-what-helps-guide` | ADHD holiday stress | health |
 | `adhd-and-life-expectancy-understanding-the-real-world-risks` | ADHD life expectancy | health |
 | `adhd-and-relationships-why-connection-feels-hard-and-how-to-make-it-easier` | ADHD relationships | health |

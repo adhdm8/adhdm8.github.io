@@ -130,6 +130,8 @@ A: Yes. A messy desk and a perfectionist mindset can coexist, because perfection
 
 A: Abandoning a project is often the brain's way of escaping the discomfort of an imperfect result, combined with ADHD's pull toward novelty. A fresh project feels flawless because it has no mistakes yet.
 
+If shame is the thing that keeps this loop going for you, read our guide to [ADHD shame and how to break the cycle](/posts/adhd-shame-why-it-sticks-and-how-to-break-the-cycle-guide).
+
 ---
 
 ### Key Takeaways

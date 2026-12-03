@@ -125,6 +125,8 @@ A: Medication can improve focus and motivation for some people, which may make s
 
 The wall often builds around daily self-care too. Our [ADHD hygiene guide](/posts/adhd-hygiene-why-showering-feels-hard-and-what-helps-guide) shows how to make showering easier to start.
 
+If shame is the thing that keeps this loop going for you, read our guide to [ADHD shame and how to break the cycle](/posts/adhd-shame-why-it-sticks-and-how-to-break-the-cycle-guide).
+
 ---
 
 ### Key Takeaways
