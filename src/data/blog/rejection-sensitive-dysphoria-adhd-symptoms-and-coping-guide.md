@@ -145,6 +145,8 @@ RSD sits within a wider pattern of intense emotions in ADHD. For the bigger pict
 
 **Related**: Perfectionism is a common armour against rejection. See [ADHD perfectionism](/posts/adhd-perfectionism-why-good-enough-feels-impossible-guide).
 
+If shame is the thing that keeps this loop going for you, read our guide to [ADHD shame and how to break the cycle](/posts/adhd-shame-why-it-sticks-and-how-to-break-the-cycle-guide).
+
 ---
 
 ### Key Takeaways

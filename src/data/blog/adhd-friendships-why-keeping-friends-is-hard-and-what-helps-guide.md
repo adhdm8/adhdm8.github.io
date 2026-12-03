@@ -144,6 +144,8 @@ A: Keep it short, honest and warm. Name the silence, say you've missed them, and
 **Q: Can ADHD cause social anxiety about friendships?**
 A: ADHD can contribute to social worry, especially after repeated criticism or rejection. If anxiety is stopping you from reaching out, a clinician can help assess both.
 
+If shame is the thing that keeps this loop going for you, read our guide to [ADHD shame and how to break the cycle](/posts/adhd-shame-why-it-sticks-and-how-to-break-the-cycle-guide).
+
 ---
 
 ### Key Takeaways
