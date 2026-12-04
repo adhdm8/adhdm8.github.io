@@ -134,6 +134,10 @@ Impulse control slips in other areas too, including [emotional eating](/posts/ad
 
 ---
 
+Spending is only one slice of the bill. See the [ADHD tax](/posts/adhd-tax-the-hidden-costs-of-adhd-and-how-to-reduce-them-guide/) for the other hidden costs and how to cut them.
+
+---
+
 ### Key Takeaways
 
 - ADHD impulse spending is linked to steep delay discounting, where immediate rewards feel more valuable than future ones.
