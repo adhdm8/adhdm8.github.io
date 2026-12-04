@@ -127,6 +127,10 @@ If lateness is wrecking your job or relationships despite good systems, talk wit
 
 ---
 
+Lateness has a price beyond the awkward apology. The [ADHD tax](/posts/adhd-tax-the-hidden-costs-of-adhd-and-how-to-reduce-them-guide/) covers the money and time it quietly costs.
+
+---
+
 ### Key Takeaways
 
 - ADHD lateness is driven by executive function differences, including time blindness, poor time estimation and difficulty with transitions.
