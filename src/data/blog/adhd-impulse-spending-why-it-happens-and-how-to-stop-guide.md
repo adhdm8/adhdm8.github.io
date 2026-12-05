@@ -90,6 +90,8 @@ ADHD-friendly budgeting works when it is automatic, visual and forgiving. A deta
 
 A good app can carry some of this load. See our list of the [best ADHD apps for adults](/posts/best-adhd-apps-for-adults-guide/) for tools that handle reminders and routines.
 
+If missed bills are part of the problem, the [ADHD life admin guide](/posts/adhd-life-admin-why-bills-and-paperwork-pile-up-and-what-helps-guide) has a weekly system for paperwork and renewals.
+
 ---
 
 ### Handle the Urge in the Moment
