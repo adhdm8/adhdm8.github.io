@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-05 · **Published posts**: 103
+> **Last reviewed**: 2026-12-05 · **Published posts**: 104
 
 ---
 
@@ -160,6 +160,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-53 | ADHD shame | health | why do I feel so much shame with ADHD; ADHD shame vs guilt; ADHD shame spiral; how to stop feeling ashamed with ADHD | ✅ 2026-11-30 |
 | P2-54 | ADHD life admin | time | why is paperwork so hard with ADHD; why do I ignore mail and bills ADHD; ADHD admin system; how to tackle admin backlog ADHD | ✅ 2026-12-01 |
 | P2-55 | ADHD working from home | work | why is working from home hard with ADHD; ADHD remote work tips; how to stay focused working from home ADHD; ADHD start work at home | ✅ 2026-12-02 |
+| P2-56 | ADHD tax | health | what is the ADHD tax; ADHD tax examples; hidden costs of ADHD; how to reduce the ADHD tax | ✅ 2026-12-04 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -267,6 +268,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-dating-why-it-feels-hard-and-how-to-date-with-adhd-guide` | ADHD dating | health |
 | `adhd-meal-planning-how-to-eat-well-without-the-overwhelm-guide` | ADHD meal planning | health |
 | `adhd-cooking-why-starting-dinner-feels-hard-and-what-helps-guide` | ADHD cooking | health |
+| `adhd-tax-the-hidden-costs-of-adhd-and-how-to-reduce-them-guide` | ADHD tax | health |
 | `adhd-holiday-stress-why-the-festive-season-overwhelms-and-what-helps-guide` | ADHD holiday stress | health |
 | `adhd-and-life-expectancy-understanding-the-real-world-risks` | ADHD life expectancy | health |
 | `adhd-and-relationships-why-connection-feels-hard-and-how-to-make-it-easier` | ADHD relationships | health |
