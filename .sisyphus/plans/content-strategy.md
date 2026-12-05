@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-02 · **Published posts**: 101
+> **Last reviewed**: 2026-12-05 · **Published posts**: 102
 
 ---
 
@@ -157,7 +157,8 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-50 | ADHD meal planning | health | ADHD grocery shopping; why do I forget to eat ADHD; ADHD meal prep ideas; easy dinners with ADHD | ✅ 2026-11-23 |
 | P2-51 | ADHD cooking | health | why is cooking so hard with ADHD; how to start cooking dinner with ADHD; ADHD cooking tips; ADHD kitchen timers and prep | ✅ 2026-11-26 |
 | P2-52 | ADHD gift ideas | tools | gifts for adults with ADHD; ADHD gifts for partner; fidget gifts for ADHD; best gadgets as ADHD gifts | ✅ 2026-11-29 |
-| P2-53 | ADHD working from home | work | why is working from home hard with ADHD; ADHD remote work tips; how to stay focused working from home ADHD; ADHD start work at home | ✅ 2026-12-02 |
+| P2-53 | ADHD life admin | time | why are bills so hard with ADHD; ADHD paperwork overwhelm; ADHD avoiding opening mail; ADHD admin system | ✅ 2026-12-05 |
+| P2-54 | ADHD working from home | work | why is working from home hard with ADHD; ADHD remote work tips; how to stay focused working from home ADHD; ADHD start work at home | ✅ 2026-12-02 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -202,6 +203,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-wall-of-awful-what-it-is-and-how-to-get-past-it` | ADHD wall of awful | time |
 | `adhd-lateness-why-youre-always-late-and-what-helps-guide` | ADHD lateness | time |
 | `adhd-decision-fatigue-why-every-choice-feels-heavy-and-what-helps-guide` | ADHD decision fatigue | time |
+| `adhd-life-admin-why-bills-and-paperwork-pile-up-and-what-helps-guide` | ADHD life admin | time |
 | `adhd-new-years-resolutions-why-they-fail-and-goals-that-stick-guide` | ADHD New Year's resolutions | time |
 | `adhd-resolution-ideas-small-new-year-goals-that-fit-your-brain-guide` | ADHD resolution ideas | time |
 | `bridging-the-knowing-doing-gap-science-backed-tools-for-managing-adhd` | ADHD knowing-doing gap | time |
