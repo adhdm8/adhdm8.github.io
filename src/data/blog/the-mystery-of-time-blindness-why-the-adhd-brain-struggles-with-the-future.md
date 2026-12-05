@@ -68,6 +68,8 @@ Once you can see time, the next step is planning with it. Our guide to [ADHD tim
 
 Related: if time blindness keeps making you late, see [ADHD lateness and what helps](/posts/adhd-lateness-why-youre-always-late-and-what-helps-guide). And when tasks feel emotionally heavy, not just time-distorted, read the [ADHD wall of awful](/posts/adhd-wall-of-awful-what-it-is-and-how-to-get-past-it).
 
+Time blindness is also why deadlines for bills and forms sneak up on us. See our [ADHD life admin guide](/posts/adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide) for a system that handles it.
+
 ### **A New Mindset**
 
 The most empowering insight from the sources is that ADHD is a **chronic developmental disability**, much like diabetes of the brain. It requires daily management through "prosthetic environments"—tools and scaffolding that help you show what you truly know.

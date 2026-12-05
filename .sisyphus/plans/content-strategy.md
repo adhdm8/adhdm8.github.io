@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-04 · **Published posts**: 101
+> **Last reviewed**: 2026-12-05 · **Published posts**: 104
 
 ---
 
@@ -157,7 +157,10 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-50 | ADHD meal planning | health | ADHD grocery shopping; why do I forget to eat ADHD; ADHD meal prep ideas; easy dinners with ADHD | ✅ 2026-11-23 |
 | P2-51 | ADHD cooking | health | why is cooking so hard with ADHD; how to start cooking dinner with ADHD; ADHD cooking tips; ADHD kitchen timers and prep | ✅ 2026-11-26 |
 | P2-52 | ADHD gift ideas | tools | gifts for adults with ADHD; ADHD gifts for partner; fidget gifts for ADHD; best gadgets as ADHD gifts | ✅ 2026-11-29 |
-| P2-53 | ADHD tax | health | what is the ADHD tax; ADHD tax examples; hidden costs of ADHD; how to reduce the ADHD tax | ✅ 2026-12-04 |
+| P2-53 | ADHD shame | health | why do I feel so much shame with ADHD; ADHD shame vs guilt; ADHD shame spiral; how to stop feeling ashamed with ADHD | ✅ 2026-11-30 |
+| P2-54 | ADHD life admin | time | why is paperwork so hard with ADHD; why do I ignore mail and bills ADHD; ADHD admin system; how to tackle admin backlog ADHD | ✅ 2026-12-01 |
+| P2-55 | ADHD working from home | work | why is working from home hard with ADHD; ADHD remote work tips; how to stay focused working from home ADHD; ADHD start work at home | ✅ 2026-12-02 |
+| P2-56 | ADHD tax | health | what is the ADHD tax; ADHD tax examples; hidden costs of ADHD; how to reduce the ADHD tax | ✅ 2026-12-04 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -200,6 +203,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-executive-dysfunction-signs-and-strategies-guide` | ADHD executive dysfunction | time |
 | `adhd-morning-routine-for-adults-that-actually-works` | ADHD morning routine | time |
 | `adhd-wall-of-awful-what-it-is-and-how-to-get-past-it` | ADHD wall of awful | time |
+| `adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide` | ADHD life admin | time |
 | `adhd-lateness-why-youre-always-late-and-what-helps-guide` | ADHD lateness | time |
 | `adhd-decision-fatigue-why-every-choice-feels-heavy-and-what-helps-guide` | ADHD decision fatigue | time |
 | `adhd-new-years-resolutions-why-they-fail-and-goals-that-stick-guide` | ADHD New Year's resolutions | time |
@@ -238,6 +242,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `coding-with-a-bionic-brain-success-tips-for-software-engineers-with-adhd` | software engineer with ADHD | work |
 | `adhd-workplace-accommodations-guide` | ADHD workplace accommodations | work |
 | `adhd-and-hong-kong-work-culture` | ADHD Hong Kong work culture | work |
+| `adhd-working-from-home-why-its-hard-and-what-helps-guide` | ADHD working from home | work |
 | `adhd-burnout-symptoms-and-recovery-guide` | ADHD burnout | work |
 | `adhd-masking-in-adults-signs-costs-and-how-to-unmask-guide` | ADHD masking in adults | work |
 | `adhd-and-sleep-hygiene-science-backed-guide` | ADHD sleep hygiene | health |
@@ -254,6 +259,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-not-replying-to-texts-why-it-happens-and-how-to-fix-it-guide` | ADHD not replying to texts | health |
 | `adhd-interrupting-why-you-cut-people-off-and-how-to-stop-guide` | ADHD interrupting | health |
 | `adhd-perfectionism-why-good-enough-feels-impossible-guide` | ADHD perfectionism | health |
+| `adhd-shame-why-it-runs-so-deep-and-how-to-loosen-it-guide` | ADHD shame | health |
 | `adhd-and-menopause-why-symptoms-get-worse-and-what-helps-guide` | ADHD and menopause | health |
 | `adhd-seasonal-depression-winter-blues-and-what-helps-guide` | ADHD seasonal depression | health |
 | `adhd-and-menstrual-cycle-why-symptoms-change-monthly-guide` | ADHD and menstrual cycle | health |
