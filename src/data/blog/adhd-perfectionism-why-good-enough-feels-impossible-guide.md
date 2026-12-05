@@ -110,7 +110,7 @@ Ask: "Would I speak to a friend like this?" Self-compassion is not letting yours
 
 ### When to Get Professional Support
 
-Perfectionism that comes with persistent anxiety, depression, disordered eating or burnout deserves professional help. Treatments such as cognitive behavioural therapy, ADHD coaching and, where appropriate, medication can all help. A clinician can also check whether anxiety is working alongside your ADHD. Our guide to [ADHD and anxiety](/posts/adhd-and-anxiety-how-to-tell-the-difference-guide) explains the overlap.
+Perfectionism that comes with persistent anxiety, depression, disordered eating or burnout deserves professional help. Treatments such as cognitive behavioural therapy, ADHD coaching and, where appropriate, medication can all help. A clinician can also check whether anxiety is working alongside your ADHD. Our guide to [ADHD and anxiety](/posts/adhd-and-anxiety-how-to-tell-the-difference-guide) explains the overlap. If shame sits underneath the perfectionism, see [ADHD shame](/posts/adhd-shame-why-it-runs-so-deep-and-how-to-loosen-it-guide).
 
 This article is educational and is not medical advice. Talk to a qualified doctor or therapist about your own situation.
 
