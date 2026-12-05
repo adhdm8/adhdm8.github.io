@@ -95,6 +95,7 @@ A: There's no guarantee it won't, but framing the request around a specific perf
 ADHD workplace accommodations work best when they're specific: name the exact barrier, propose the exact fix, and put it in writing. You don't need a diagnosis in hand to start asking, and you don't need to disclose more than the situation requires.
 
 **Next step:** Pick one recurring friction point from this week — a missed verbal instruction, a blown deadline, a distracting workspace — and turn it into one sentence you could say to your manager tomorrow.
+Remote worker? Our guide to [ADHD working from home](/posts/adhd-working-from-home-why-its-hard-and-what-helps-guide/) covers routines and adjustments to ask for.
 
 ---
 
