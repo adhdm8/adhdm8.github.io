@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-01 · **Published posts**: 102
+> **Last reviewed**: 2026-12-05 · **Published posts**: 103
 
 ---
 
@@ -159,6 +159,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-52 | ADHD gift ideas | tools | gifts for adults with ADHD; ADHD gifts for partner; fidget gifts for ADHD; best gadgets as ADHD gifts | ✅ 2026-11-29 |
 | P2-53 | ADHD shame | health | why do I feel so much shame with ADHD; ADHD shame vs guilt; ADHD shame spiral; how to stop feeling ashamed with ADHD | ✅ 2026-11-30 |
 | P2-54 | ADHD life admin | time | why is paperwork so hard with ADHD; why do I ignore mail and bills ADHD; ADHD admin system; how to tackle admin backlog ADHD | ✅ 2026-12-01 |
+| P2-55 | ADHD working from home | work | why is working from home hard with ADHD; ADHD remote work tips; how to stay focused working from home ADHD; ADHD start work at home | ✅ 2026-12-02 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -240,6 +241,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `coding-with-a-bionic-brain-success-tips-for-software-engineers-with-adhd` | software engineer with ADHD | work |
 | `adhd-workplace-accommodations-guide` | ADHD workplace accommodations | work |
 | `adhd-and-hong-kong-work-culture` | ADHD Hong Kong work culture | work |
+| `adhd-working-from-home-why-its-hard-and-what-helps-guide` | ADHD working from home | work |
 | `adhd-burnout-symptoms-and-recovery-guide` | ADHD burnout | work |
 | `adhd-masking-in-adults-signs-costs-and-how-to-unmask-guide` | ADHD masking in adults | work |
 | `adhd-and-sleep-hygiene-science-backed-guide` | ADHD sleep hygiene | health |

@@ -137,6 +137,8 @@ Preventing ADHD burnout means building slack and early warning signs into your l
 
 ---
 
+If remote work is draining you, see [ADHD working from home](/posts/adhd-working-from-home-why-its-hard-and-what-helps-guide/).
+
 ### Key Takeaways
 
 - ADHD burnout is not a formal diagnosis, but it describes real exhaustion caused by long-term compensation for ADHD demands.
