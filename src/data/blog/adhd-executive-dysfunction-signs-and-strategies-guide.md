@@ -102,6 +102,8 @@ Poor sleep, skipped meals and no movement all weaken executive function. Our gui
 
 > **Pro-tip from ADHD m8:** Use a "5-minute deal." Tell yourself you only have to work for five minutes, and you're allowed to stop. Most days, you won't.
 
+Executive dysfunction shows up loudest in boring adult paperwork, which is covered in our [ADHD life admin guide](/posts/adhd-life-admin-why-bills-and-paperwork-pile-up-and-what-helps-guide).
+
 ---
 
 ### Does ADHD Medication Help Executive Function?
