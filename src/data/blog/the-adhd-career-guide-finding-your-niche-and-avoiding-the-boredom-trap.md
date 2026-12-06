@@ -54,3 +54,5 @@ Because ADHD is a disorder of **"doing what you know"** rather than "knowing wha
 **Final Thought:** Life expectancy for untreated ADHD can be significantly shorter—sometimes by as much as **10 years**—due to increased risks of accidents and impulsivity-related health issues (we break down [what actually drives that risk](/posts/adhd-and-life-expectancy-understanding-the-real-world-risks/)). Finding a job that fits your brain is not just about happiness; it is a critical component of **long-term health and safety**.
 
 If you work remotely, see [ADHD working from home](/posts/adhd-working-from-home-why-its-hard-and-what-helps-guide/) for practical setups.
+
+Heading into an interview? See our [ADHD job interview tips](/posts/adhd-job-interview-tips-for-adults-how-to-prepare-and-stand-out-guide/) for preparation and disclosure advice.
