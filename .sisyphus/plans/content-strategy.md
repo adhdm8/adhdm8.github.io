@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-06 · **Published posts**: 105
+> **Last reviewed**: 2026-12-07 · **Published posts**: 106
 
 ---
 
@@ -162,6 +162,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-55 | ADHD working from home | work | why is working from home hard with ADHD; ADHD remote work tips; how to stay focused working from home ADHD; ADHD start work at home | ✅ 2026-12-02 |
 | P2-56 | ADHD tax | health | what is the ADHD tax; ADHD tax examples; hidden costs of ADHD; how to reduce the ADHD tax | ✅ 2026-12-04 |
 | P2-57 | ADHD job interview tips | work | how to prepare for an interview with ADHD; ADHD interview anxiety; should I tell an employer I have ADHD; why do I ramble in interviews ADHD | ✅ 2026-12-06 |
+| P2-58 | ADHD and laziness | health | is ADHD just laziness; ADHD vs laziness how to tell; why do I feel lazy but guilty ADHD; why can I focus on games but not chores ADHD | ✅ 2026-12-07 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -270,6 +271,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-dating-why-it-feels-hard-and-how-to-date-with-adhd-guide` | ADHD dating | health |
 | `adhd-meal-planning-how-to-eat-well-without-the-overwhelm-guide` | ADHD meal planning | health |
 | `adhd-cooking-why-starting-dinner-feels-hard-and-what-helps-guide` | ADHD cooking | health |
+| `adhd-and-laziness-why-youre-not-lazy-and-what-is-really-going-on-guide` | ADHD and laziness | health |
 | `adhd-tax-the-hidden-costs-of-adhd-and-how-to-reduce-them-guide` | ADHD tax | health |
 | `adhd-holiday-stress-why-the-festive-season-overwhelms-and-what-helps-guide` | ADHD holiday stress | health |
 | `adhd-and-life-expectancy-understanding-the-real-world-risks` | ADHD life expectancy | health |

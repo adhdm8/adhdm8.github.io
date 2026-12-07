@@ -23,7 +23,7 @@ This guide explains why you procrastinate with ADHD, why the last-minute panic s
 
 ### Is ADHD Procrastination Just Laziness?
 
-ADHD procrastination is not laziness. Laziness means lacking motivation to do something; ADHD procrastination usually means wanting to do it, feeling bad about not doing it, and still not managing to start.
+ADHD procrastination is not laziness (more in [ADHD and laziness](/posts/adhd-and-laziness-why-youre-not-lazy-and-what-is-really-going-on-guide/)). Laziness means lacking motivation to do something; ADHD procrastination usually means wanting to do it, feeling bad about not doing it, and still not managing to start.
 
 Research backs this up. A well-known review by Piers Steel in _Psychological Bulletin_ defined procrastination as voluntarily delaying an intended action despite expecting to be worse off for it, and linked it to impulsiveness and poor self-regulation. Those are exactly the areas where ADHD makes things harder. The [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd) lists trouble organising tasks and finishing them among common ADHD signs.
 
