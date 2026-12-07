@@ -36,7 +36,7 @@ Typical signs of shame in adults with ADHD include:
 
 ### Why Does ADHD Cause Shame?
 
-ADHD causes shame mainly because the symptoms are easy to read as character flaws, and many people with ADHD hear that reading repeated for years. Forgetfulness looks like carelessness. Lateness looks like disrespect. Unfinished projects look like laziness.
+ADHD causes shame mainly because the symptoms are easy to read as character flaws, and many people with ADHD hear that reading repeated for years. Forgetfulness looks like carelessness. Lateness looks like disrespect. Unfinished projects look like laziness (see [ADHD and laziness](/posts/adhd-and-laziness-why-youre-not-lazy-and-what-is-really-going-on-guide/) for how to tell the difference).
 
 Several things feed the cycle:
 

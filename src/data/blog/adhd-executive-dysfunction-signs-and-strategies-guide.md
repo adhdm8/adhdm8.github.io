@@ -60,7 +60,7 @@ Executive skills also mature more slowly in ADHD. Research on brain development,
 
 ### Executive Dysfunction vs Laziness
 
-Executive dysfunction is not laziness, because laziness is a lack of desire to act, while executive dysfunction is a failure to convert desire into action. People with executive dysfunction usually feel intense guilt about what they haven't done, which lazy people typically don't.
+Executive dysfunction is not laziness, because laziness is a lack of desire to act, while executive dysfunction is a failure to convert desire into action. People with executive dysfunction usually feel intense guilt about what they haven't done, which lazy people typically don't. For the full comparison, read [ADHD and laziness](/posts/adhd-and-laziness-why-youre-not-lazy-and-what-is-really-going-on-guide/).
 
 A quick test: if you'd happily do the task but something invisible stops you, that's executive function. If you don't care and don't want to do it, that's a different question.
 
