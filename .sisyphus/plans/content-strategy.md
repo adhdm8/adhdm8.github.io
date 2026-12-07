@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-05 · **Published posts**: 104
+> **Last reviewed**: 2026-12-06 · **Published posts**: 105
 
 ---
 
@@ -161,6 +161,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-54 | ADHD life admin | time | why is paperwork so hard with ADHD; why do I ignore mail and bills ADHD; ADHD admin system; how to tackle admin backlog ADHD | ✅ 2026-12-01 |
 | P2-55 | ADHD working from home | work | why is working from home hard with ADHD; ADHD remote work tips; how to stay focused working from home ADHD; ADHD start work at home | ✅ 2026-12-02 |
 | P2-56 | ADHD tax | health | what is the ADHD tax; ADHD tax examples; hidden costs of ADHD; how to reduce the ADHD tax | ✅ 2026-12-04 |
+| P2-57 | ADHD job interview tips | work | how to prepare for an interview with ADHD; ADHD interview anxiety; should I tell an employer I have ADHD; why do I ramble in interviews ADHD | ✅ 2026-12-06 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -243,6 +244,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-workplace-accommodations-guide` | ADHD workplace accommodations | work |
 | `adhd-and-hong-kong-work-culture` | ADHD Hong Kong work culture | work |
 | `adhd-working-from-home-why-its-hard-and-what-helps-guide` | ADHD working from home | work |
+| `adhd-job-interview-tips-for-adults-how-to-prepare-and-stand-out-guide` | ADHD job interview tips | work |
 | `adhd-burnout-symptoms-and-recovery-guide` | ADHD burnout | work |
 | `adhd-masking-in-adults-signs-costs-and-how-to-unmask-guide` | ADHD masking in adults | work |
 | `adhd-and-sleep-hygiene-science-backed-guide` | ADHD sleep hygiene | health |
