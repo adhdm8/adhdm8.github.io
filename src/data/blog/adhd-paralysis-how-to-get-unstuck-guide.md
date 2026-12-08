@@ -138,6 +138,8 @@ Does fear of getting it wrong keep you frozen? Read about [ADHD perfectionism](/
 
 Too many choices draining you before you even start? See our guide to [ADHD decision fatigue](/posts/adhd-decision-fatigue-why-every-choice-feels-heavy-and-what-helps-guide).
 
+Feeling flooded rather than stuck on one task? Our guide to [ADHD overwhelm](/posts/adhd-overwhelm-why-everything-feels-too-much-and-how-to-cope-guide/) gives a 5-step reset for when everything feels like too much.
+
 ---
 
 ### Key Takeaways
