@@ -143,6 +143,8 @@ Our guide to [ADHD medication for adults](/posts/adhd-medication-for-adults-what
 
 **A:** Use defaults, a "good enough" rule, a three-option cap and a timer. Fewer open options and a clear stopping point speed things up more than willpower does.
 
+Feeling flooded rather than stuck on one task? Our guide to [ADHD overwhelm](/posts/adhd-overwhelm-why-everything-feels-too-much-and-how-to-cope-guide/) gives a 5-step reset for when everything feels like too much.
+
 ---
 
 ### Key Takeaways
