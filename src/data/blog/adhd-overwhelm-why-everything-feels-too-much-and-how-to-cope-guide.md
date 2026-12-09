@@ -140,6 +140,10 @@ A: If overwhelm regularly affects work, relationships or mood, or comes with per
 
 ---
 
+If the flood arrives every Sunday evening, see [ADHD Sunday scaries](/posts/adhd-sunday-scaries-why-sunday-dread-hits-and-what-helps-guide/) for a weekly reset routine.
+
+---
+
 ### Key Takeaways
 
 - ADHD overwhelm happens when incoming demands exceed working memory and prioritising capacity, which are executive functions affected by ADHD.

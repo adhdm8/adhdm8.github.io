@@ -120,6 +120,10 @@ If getting clean is the step you skip, read [ADHD hygiene: why showering feels h
 
 ---
 
+Monday mornings go better when Sunday is prepared. Our guide to [ADHD Sunday scaries](/posts/adhd-sunday-scaries-why-sunday-dread-hits-and-what-helps-guide/) shows how.
+
+---
+
 ### Key Takeaways
 
 - ADHD mornings are harder because adults with ADHD are more likely to have a delayed body clock, weaker task initiation and impaired time perception
