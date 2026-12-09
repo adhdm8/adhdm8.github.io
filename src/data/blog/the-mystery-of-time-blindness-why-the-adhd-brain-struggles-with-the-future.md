@@ -70,6 +70,8 @@ Related: if time blindness keeps making you late, see [ADHD lateness and what he
 
 Time blindness is also why deadlines for bills and forms sneak up on us. See our [ADHD life admin guide](/posts/adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide) for a system that handles it.
 
+Time blindness also explains why the weekend vanishes and dread arrives on Sunday evening. See [ADHD Sunday scaries](/posts/adhd-sunday-scaries-why-sunday-dread-hits-and-what-helps-guide/).
+
 ### **A New Mindset**
 
 The most empowering insight from the sources is that ADHD is a **chronic developmental disability**, much like diabetes of the brain. It requires daily management through "prosthetic environments"—tools and scaffolding that help you show what you truly know.

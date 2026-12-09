@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-08 · **Published posts**: 107
+> **Last reviewed**: 2026-12-09 · **Published posts**: 108
 
 ---
 
@@ -164,6 +164,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-57 | ADHD job interview tips | work | how to prepare for an interview with ADHD; ADHD interview anxiety; should I tell an employer I have ADHD; why do I ramble in interviews ADHD | ✅ 2026-12-06 |
 | P2-58 | ADHD and laziness | health | is ADHD just laziness; ADHD vs laziness how to tell; why do I feel lazy but guilty ADHD; why can I focus on games but not chores ADHD | ✅ 2026-12-07 |
 | P2-59 | ADHD overwhelm | time | ADHD overwhelm symptoms; why do I shut down when overwhelmed ADHD; how to cope with ADHD overwhelm; ADHD overwhelm vs burnout | ✅ 2026-12-08 |
+| P2-60 | ADHD Sunday scaries | time | why do I get Sunday scaries with ADHD; how to stop dreading Monday with ADHD; ADHD Sunday anxiety routine; Sunday scaries vs anxiety | ✅ 2026-12-09 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -207,6 +208,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-morning-routine-for-adults-that-actually-works` | ADHD morning routine | time |
 | `adhd-wall-of-awful-what-it-is-and-how-to-get-past-it` | ADHD wall of awful | time |
 | `adhd-overwhelm-why-everything-feels-too-much-and-how-to-cope-guide` | ADHD overwhelm | time |
+| `adhd-sunday-scaries-why-sunday-dread-hits-and-what-helps-guide` | ADHD Sunday scaries | time |
 | `adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide` | ADHD life admin | time |
 | `adhd-lateness-why-youre-always-late-and-what-helps-guide` | ADHD lateness | time |
 | `adhd-decision-fatigue-why-every-choice-feels-heavy-and-what-helps-guide` | ADHD decision fatigue | time |
