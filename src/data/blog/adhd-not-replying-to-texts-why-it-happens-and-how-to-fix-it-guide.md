@@ -129,6 +129,10 @@ For the bigger picture, see our guide to [ADHD friendships](/posts/adhd-friendsh
 
 ---
 
+Calls can feel even harder than texts. If so, see our guide to [ADHD phone anxiety](/posts/adhd-phone-anxiety-why-calls-feel-so-hard-and-what-helps-guide/).
+
+---
+
 ### Key Takeaways
 
 - Not replying to texts with ADHD is usually caused by working memory lapses and task initiation difficulty, not lack of care.

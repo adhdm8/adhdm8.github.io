@@ -119,6 +119,10 @@ See a doctor soon if anxiety is constant, causing panic attacks, or interfering 
 
 ---
 
+Dreading phone calls is a common overlap point, covered in our guide to [ADHD phone anxiety](/posts/adhd-phone-anxiety-why-calls-feel-so-hard-and-what-helps-guide/).
+
+---
+
 ### Key Takeaways
 
 - ADHD and anxiety share symptoms like poor focus, restlessness, and sleep trouble, so they are commonly mistaken for each other.
