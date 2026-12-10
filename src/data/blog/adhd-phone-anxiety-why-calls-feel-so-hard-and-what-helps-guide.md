@@ -67,11 +67,11 @@ Answering an unplanned call interrupts whatever you were doing and forces an ins
 
 ADHD phone anxiety and a general anxiety disorder can look similar, and they often exist together. The difference is usually in the trigger and the trail it leaves.
 
-| | ADHD-driven call avoidance | Anxiety-driven call avoidance |
-|---|---|---|
-| Main driver | Task initiation, memory, fast processing | Fear of negative outcomes or judgement |
-| Pattern | Avoids calls but also forgets and loses track | Avoids many social or performance situations |
-| Relief | Eased by prep, scripts and structure | Eased by gradual exposure and therapy |
+|             | ADHD-driven call avoidance                    | Anxiety-driven call avoidance                |
+| ----------- | --------------------------------------------- | -------------------------------------------- |
+| Main driver | Task initiation, memory, fast processing      | Fear of negative outcomes or judgement       |
+| Pattern     | Avoids calls but also forgets and loses track | Avoids many social or performance situations |
+| Relief      | Eased by prep, scripts and structure          | Eased by gradual exposure and therapy        |
 
 Many adults have both. If dread spreads beyond calls into most of daily life, read our guide on [how to tell ADHD and anxiety apart](/posts/adhd-and-anxiety-how-to-tell-the-difference-guide/) and consider talking to a clinician. The [NIMH page on anxiety disorders](https://www.nimh.nih.gov/health/topics/anxiety-disorders) explains common symptoms and treatment options.
 
