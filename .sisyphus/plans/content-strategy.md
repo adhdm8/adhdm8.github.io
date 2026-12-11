@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-09 · **Published posts**: 108
+> **Last reviewed**: 2026-12-11 · **Published posts**: 109
 
 ---
 
@@ -165,6 +165,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-58 | ADHD and laziness | health | is ADHD just laziness; ADHD vs laziness how to tell; why do I feel lazy but guilty ADHD; why can I focus on games but not chores ADHD | ✅ 2026-12-07 |
 | P2-59 | ADHD overwhelm | time | ADHD overwhelm symptoms; why do I shut down when overwhelmed ADHD; how to cope with ADHD overwhelm; ADHD overwhelm vs burnout | ✅ 2026-12-08 |
 | P2-60 | ADHD Sunday scaries | time | why do I get Sunday scaries with ADHD; how to stop dreading Monday with ADHD; ADHD Sunday anxiety routine; Sunday scaries vs anxiety | ✅ 2026-12-09 |
+| P2-61 | ADHD hobbies | focus | why do I start so many hobbies ADHD; ADHD hobby hopping; why do I abandon hobbies ADHD; best hobbies for ADHD adults | ✅ 2026-12-11 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -226,6 +227,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-hyperfocus-how-to-use-it-and-stop-it-guide` | ADHD hyperfocus | focus |
 | `adhd-dopamine-menu-how-to-build-one-guide` | ADHD dopamine menu | focus |
 | `adhd-brown-noise-does-it-help-focus-guide` | ADHD brown noise | focus |
+| `adhd-hobbies-why-you-start-many-and-finish-few-guide` | ADHD hobbies | focus |
 | `adhd-stimming-in-adults-signs-types-and-what-helps-guide` | ADHD stimming | focus |
 | `adhd-working-memory-why-you-forget-and-what-helps-guide` | ADHD working memory | focus |
 | `adhd-zoning-out-why-your-mind-drifts-and-how-to-stay-present-guide` | ADHD zoning out | focus |

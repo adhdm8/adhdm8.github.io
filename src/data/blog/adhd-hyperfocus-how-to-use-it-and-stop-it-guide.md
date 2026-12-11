@@ -133,6 +133,10 @@ If that pattern sounds familiar, our [adult ADHD diagnosis guide](/posts/adult-a
 
 ---
 
+If you're also wondering why new interests fade so fast, read our guide to [ADHD hobbies](/posts/adhd-hobbies-why-you-start-many-and-finish-few-guide/).
+
+---
+
 ### Key Takeaways
 
 - ADHD hyperfocus is intense, hard-to-interrupt concentration driven by interest and reward rather than by importance.
