@@ -142,6 +142,10 @@ A: Swap the label for a question: "What part of starting is hard?" Naming the sp
 
 ---
 
+Related: [why ADHD boredom feels so painful](/posts/adhd-boredom-why-boredom-feels-painful-and-what-helps-guide/).
+
+---
+
 ### Key Takeaways
 
 - ADHD is not laziness: it is a neurodevelopmental condition affecting executive function, which governs starting and sustaining tasks.

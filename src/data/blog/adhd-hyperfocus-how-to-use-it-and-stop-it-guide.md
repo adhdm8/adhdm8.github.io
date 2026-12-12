@@ -133,6 +133,10 @@ If that pattern sounds familiar, our [adult ADHD diagnosis guide](/posts/adult-a
 
 ---
 
+Related: [why ADHD boredom feels so painful](/posts/adhd-boredom-why-boredom-feels-painful-and-what-helps-guide/).
+
+---
+
 ### Key Takeaways
 
 - ADHD hyperfocus is intense, hard-to-interrupt concentration driven by interest and reward rather than by importance.
