@@ -133,7 +133,7 @@ If that pattern sounds familiar, our [adult ADHD diagnosis guide](/posts/adult-a
 
 ---
 
-If you're also wondering why new interests fade so fast, read our guide to [ADHD hobbies](/posts/adhd-hobbies-why-you-start-many-and-finish-few-guide/).
+Related: [why ADHD boredom feels so painful](/posts/adhd-boredom-why-boredom-feels-painful-and-what-helps-guide/). If you're also wondering why new interests fade so fast, read our guide to [ADHD hobbies](/posts/adhd-hobbies-why-you-start-many-and-finish-few-guide/).
 
 ---
 

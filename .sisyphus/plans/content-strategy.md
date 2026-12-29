@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-29 · **Published posts**: 110
+> **Last reviewed**: 2026-12-29 · **Published posts**: 111
 
 ---
 
@@ -167,6 +167,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-60 | ADHD Sunday scaries | time | why do I get Sunday scaries with ADHD; how to stop dreading Monday with ADHD; ADHD Sunday anxiety routine; Sunday scaries vs anxiety | ✅ 2026-12-09 |
 | P2-61 | ADHD phone anxiety | health | why do I hate phone calls ADHD; ADHD phone call anxiety adults; how to make phone calls with ADHD; ADHD avoiding voicemail | ✅ 2026-12-10 |
 | P2-62 | ADHD hobbies | focus | why do I start so many hobbies ADHD; ADHD hobby hopping; why do I abandon hobbies ADHD; best hobbies for ADHD adults | ✅ 2026-12-11 |
+| P2-63 | ADHD boredom | focus | why do I get bored so easily ADHD; ADHD boredom vs depression; how to cope with boredom ADHD; ADHD boredom at work | ✅ 2026-12-10 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -227,6 +228,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-coaching-what-it-is-and-is-it-worth-it` | ADHD coaching | focus |
 | `adhd-hyperfocus-how-to-use-it-and-stop-it-guide` | ADHD hyperfocus | focus |
 | `adhd-dopamine-menu-how-to-build-one-guide` | ADHD dopamine menu | focus |
+| `adhd-boredom-why-boredom-feels-painful-and-what-helps-guide` | ADHD boredom | focus |
 | `adhd-brown-noise-does-it-help-focus-guide` | ADHD brown noise | focus |
 | `adhd-hobbies-why-you-start-many-and-finish-few-guide` | ADHD hobbies | focus |
 | `adhd-stimming-in-adults-signs-types-and-what-helps-guide` | ADHD stimming | focus |
