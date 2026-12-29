@@ -147,6 +147,10 @@ Struggling with the dull stuff in between? See [why ADHD boredom feels so painfu
 
 ---
 
+If you're also wondering why new interests fade so fast, read our guide to [ADHD hobbies](/posts/adhd-hobbies-why-you-start-many-and-finish-few-guide/).
+
+---
+
 ### Key Takeaways
 
 - An ADHD dopamine menu is a pre-written list of healthy rewards, grouped by effort and time, that you choose from when motivation drops.
