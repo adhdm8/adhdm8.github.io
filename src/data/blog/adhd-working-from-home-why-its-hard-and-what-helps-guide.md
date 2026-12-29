@@ -171,6 +171,10 @@ A: In many countries, yes. Ask for specific, practical changes such as written i
 
 ---
 
+Calls are a frequent sticking point too, so see [ADHD phone anxiety](/posts/adhd-phone-anxiety-why-calls-feel-so-hard-and-what-helps-guide/) for scripts and setups.
+
+---
+
 ### Key Takeaways
 
 - ADHD working from home is hard because remote work removes external structure that supports task initiation, planning and time awareness.
