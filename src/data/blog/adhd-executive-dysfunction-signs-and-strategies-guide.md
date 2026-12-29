@@ -104,6 +104,8 @@ Poor sleep, skipped meals and no movement all weaken executive function. Our gui
 
 ---
 
+Executive function gets an extra squeeze when a fixed time is looming. See [ADHD waiting mode](/posts/adhd-waiting-mode-why-you-cant-start-before-appointments-guide) for why, and what helps.
+
 ### Does ADHD Medication Help Executive Function?
 
 ADHD medication can improve executive function symptoms for many people, but it doesn't teach the skills and doesn't work the same way for everyone. Stimulants and non-stimulants act on brain chemicals such as dopamine and noradrenaline, which can make starting and sustaining tasks easier.

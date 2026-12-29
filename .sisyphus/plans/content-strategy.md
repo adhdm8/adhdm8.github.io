@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-29 · **Published posts**: 111
+> **Last reviewed**: 2026-12-29 · **Published posts**: 112
 
 ---
 
@@ -168,6 +168,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-61 | ADHD phone anxiety | health | why do I hate phone calls ADHD; ADHD phone call anxiety adults; how to make phone calls with ADHD; ADHD avoiding voicemail | ✅ 2026-12-10 |
 | P2-62 | ADHD hobbies | focus | why do I start so many hobbies ADHD; ADHD hobby hopping; why do I abandon hobbies ADHD; best hobbies for ADHD adults | ✅ 2026-12-11 |
 | P2-63 | ADHD boredom | focus | why do I get bored so easily ADHD; ADHD boredom vs depression; how to cope with boredom ADHD; ADHD boredom at work | ✅ 2026-12-10 |
+| P2-64 | ADHD waiting mode | time | why can't I do anything before an appointment ADHD; ADHD waiting mode vs paralysis; how to get out of waiting mode; is waiting mode an ADHD symptom | ✅ 2026-12-29 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -214,6 +215,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-sunday-scaries-why-sunday-dread-hits-and-what-helps-guide` | ADHD Sunday scaries | time |
 | `adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide` | ADHD life admin | time |
 | `adhd-lateness-why-youre-always-late-and-what-helps-guide` | ADHD lateness | time |
+| `adhd-waiting-mode-why-you-cant-start-before-appointments-guide` | ADHD waiting mode | time |
 | `adhd-decision-fatigue-why-every-choice-feels-heavy-and-what-helps-guide` | ADHD decision fatigue | time |
 | `adhd-new-years-resolutions-why-they-fail-and-goals-that-stick-guide` | ADHD New Year's resolutions | time |
 | `adhd-resolution-ideas-small-new-year-goals-that-fit-your-brain-guide` | ADHD resolution ideas | time |
