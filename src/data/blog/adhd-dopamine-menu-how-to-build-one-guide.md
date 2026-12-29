@@ -143,7 +143,11 @@ A: Novelty fades quickly with ADHD. Rotate items every few weeks and add new one
 
 ---
 
-Want a free, low-effort item for your menu? Try [ADHD brown noise](/posts/adhd-brown-noise-does-it-help-focus-guide) for a focus block.
+Struggling with the dull stuff in between? See [why ADHD boredom feels so painful](/posts/adhd-boredom-why-boredom-feels-painful-and-what-helps-guide/). Want a free, low-effort item for your menu? Try [ADHD brown noise](/posts/adhd-brown-noise-does-it-help-focus-guide) for a focus block.
+
+---
+
+If you're also wondering why new interests fade so fast, read our guide to [ADHD hobbies](/posts/adhd-hobbies-why-you-start-many-and-finish-few-guide/).
 
 ---
 

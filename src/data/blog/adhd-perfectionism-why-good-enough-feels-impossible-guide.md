@@ -132,6 +132,10 @@ A: Abandoning a project is often the brain's way of escaping the discomfort of a
 
 ---
 
+If you're also wondering why new interests fade so fast, read our guide to [ADHD hobbies](/posts/adhd-hobbies-why-you-start-many-and-finish-few-guide/).
+
+---
+
 ### Key Takeaways
 
 - ADHD perfectionism is commonly a protective response to years of criticism and frequent mistakes, not a sign of high standards or vanity.

@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-29 · **Published posts**: 109
+> **Last reviewed**: 2026-12-29 · **Published posts**: 112
 
 ---
 
@@ -165,6 +165,9 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-58 | ADHD and laziness | health | is ADHD just laziness; ADHD vs laziness how to tell; why do I feel lazy but guilty ADHD; why can I focus on games but not chores ADHD | ✅ 2026-12-07 |
 | P2-59 | ADHD overwhelm | time | ADHD overwhelm symptoms; why do I shut down when overwhelmed ADHD; how to cope with ADHD overwhelm; ADHD overwhelm vs burnout | ✅ 2026-12-08 |
 | P2-60 | ADHD Sunday scaries | time | why do I get Sunday scaries with ADHD; how to stop dreading Monday with ADHD; ADHD Sunday anxiety routine; Sunday scaries vs anxiety | ✅ 2026-12-09 |
+| P2-61 | ADHD phone anxiety | health | why do I hate phone calls ADHD; ADHD phone call anxiety adults; how to make phone calls with ADHD; ADHD avoiding voicemail | ✅ 2026-12-10 |
+| P2-62 | ADHD hobbies | focus | why do I start so many hobbies ADHD; ADHD hobby hopping; why do I abandon hobbies ADHD; best hobbies for ADHD adults | ✅ 2026-12-11 |
+| P2-63 | ADHD boredom | focus | why do I get bored so easily ADHD; ADHD boredom vs depression; how to cope with boredom ADHD; ADHD boredom at work | ✅ 2026-12-10 |
 | P2-64 | ADHD waiting mode | time | why can't I do anything before an appointment ADHD; ADHD waiting mode vs paralysis; how to get out of waiting mode; is waiting mode an ADHD symptom | ✅ 2026-12-29 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
@@ -227,7 +230,9 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-coaching-what-it-is-and-is-it-worth-it` | ADHD coaching | focus |
 | `adhd-hyperfocus-how-to-use-it-and-stop-it-guide` | ADHD hyperfocus | focus |
 | `adhd-dopamine-menu-how-to-build-one-guide` | ADHD dopamine menu | focus |
+| `adhd-boredom-why-boredom-feels-painful-and-what-helps-guide` | ADHD boredom | focus |
 | `adhd-brown-noise-does-it-help-focus-guide` | ADHD brown noise | focus |
+| `adhd-hobbies-why-you-start-many-and-finish-few-guide` | ADHD hobbies | focus |
 | `adhd-stimming-in-adults-signs-types-and-what-helps-guide` | ADHD stimming | focus |
 | `adhd-working-memory-why-you-forget-and-what-helps-guide` | ADHD working memory | focus |
 | `adhd-zoning-out-why-your-mind-drifts-and-how-to-stay-present-guide` | ADHD zoning out | focus |
@@ -266,6 +271,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-doomscrolling-why-you-cant-stop-and-how-to-break-the-loop` | ADHD doomscrolling | health |
 | `adhd-impulse-spending-why-it-happens-and-how-to-stop-guide` | ADHD impulse spending | health |
 | `adhd-not-replying-to-texts-why-it-happens-and-how-to-fix-it-guide` | ADHD not replying to texts | health |
+| `adhd-phone-anxiety-why-calls-feel-so-hard-and-what-helps-guide` | ADHD phone anxiety | health |
 | `adhd-interrupting-why-you-cut-people-off-and-how-to-stop-guide` | ADHD interrupting | health |
 | `adhd-perfectionism-why-good-enough-feels-impossible-guide` | ADHD perfectionism | health |
 | `adhd-shame-why-it-runs-so-deep-and-how-to-loosen-it-guide` | ADHD shame | health |
