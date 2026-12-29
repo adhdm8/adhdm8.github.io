@@ -10,7 +10,7 @@ tags:
   - adhd
   - science
   - personal
-description: "ADHD boredom isn't a character flaw. Learn why boredom feels physically painful with ADHD, what drives it, and practical ways to handle it without doomscrolling."
+description: "ADHD boredom isn't a character flaw. Learn why boredom feels physically painful with ADHD, what drives it, and how to handle it without just doomscrolling."
 ---
 
 **ADHD boredom** isn't the mild "nothing to do" feeling most people know. For many adults with ADHD it feels itchy, restless and almost painful, like your brain is shouting for something, anything, to happen right now.
