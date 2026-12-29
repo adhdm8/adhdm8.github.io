@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-09 · **Published posts**: 108
+> **Last reviewed**: 2026-12-10 · **Published posts**: 109
 
 ---
 
@@ -165,6 +165,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-58 | ADHD and laziness | health | is ADHD just laziness; ADHD vs laziness how to tell; why do I feel lazy but guilty ADHD; why can I focus on games but not chores ADHD | ✅ 2026-12-07 |
 | P2-59 | ADHD overwhelm | time | ADHD overwhelm symptoms; why do I shut down when overwhelmed ADHD; how to cope with ADHD overwhelm; ADHD overwhelm vs burnout | ✅ 2026-12-08 |
 | P2-60 | ADHD Sunday scaries | time | why do I get Sunday scaries with ADHD; how to stop dreading Monday with ADHD; ADHD Sunday anxiety routine; Sunday scaries vs anxiety | ✅ 2026-12-09 |
+| P2-61 | ADHD phone anxiety | health | why do I hate phone calls ADHD; ADHD phone call anxiety adults; how to make phone calls with ADHD; ADHD avoiding voicemail | ✅ 2026-12-10 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -264,6 +265,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-doomscrolling-why-you-cant-stop-and-how-to-break-the-loop` | ADHD doomscrolling | health |
 | `adhd-impulse-spending-why-it-happens-and-how-to-stop-guide` | ADHD impulse spending | health |
 | `adhd-not-replying-to-texts-why-it-happens-and-how-to-fix-it-guide` | ADHD not replying to texts | health |
+| `adhd-phone-anxiety-why-calls-feel-so-hard-and-what-helps-guide` | ADHD phone anxiety | health |
 | `adhd-interrupting-why-you-cut-people-off-and-how-to-stop-guide` | ADHD interrupting | health |
 | `adhd-perfectionism-why-good-enough-feels-impossible-guide` | ADHD perfectionism | health |
 | `adhd-shame-why-it-runs-so-deep-and-how-to-loosen-it-guide` | ADHD shame | health |
