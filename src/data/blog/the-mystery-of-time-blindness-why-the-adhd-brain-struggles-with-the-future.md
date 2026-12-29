@@ -72,6 +72,8 @@ Time blindness is also why deadlines for bills and forms sneak up on us. See our
 
 Time blindness also explains why the weekend vanishes and dread arrives on Sunday evening. See [ADHD Sunday scaries](/posts/adhd-sunday-scaries-why-sunday-dread-hits-and-what-helps-guide/).
 
+Does one afternoon appointment swallow your whole morning? Read about [ADHD waiting mode](/posts/adhd-waiting-mode-why-you-cant-start-before-appointments-guide).
+
 ### **A New Mindset**
 
 The most empowering insight from the sources is that ADHD is a **chronic developmental disability**, much like diabetes of the brain. It requires daily management through "prosthetic environments"—tools and scaffolding that help you show what you truly know.

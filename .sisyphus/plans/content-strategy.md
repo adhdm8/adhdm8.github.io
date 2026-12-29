@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-09 · **Published posts**: 108
+> **Last reviewed**: 2026-12-29 · **Published posts**: 109
 
 ---
 
@@ -165,6 +165,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-58 | ADHD and laziness | health | is ADHD just laziness; ADHD vs laziness how to tell; why do I feel lazy but guilty ADHD; why can I focus on games but not chores ADHD | ✅ 2026-12-07 |
 | P2-59 | ADHD overwhelm | time | ADHD overwhelm symptoms; why do I shut down when overwhelmed ADHD; how to cope with ADHD overwhelm; ADHD overwhelm vs burnout | ✅ 2026-12-08 |
 | P2-60 | ADHD Sunday scaries | time | why do I get Sunday scaries with ADHD; how to stop dreading Monday with ADHD; ADHD Sunday anxiety routine; Sunday scaries vs anxiety | ✅ 2026-12-09 |
+| P2-64 | ADHD waiting mode | time | why can't I do anything before an appointment ADHD; ADHD waiting mode vs paralysis; how to get out of waiting mode; is waiting mode an ADHD symptom | ✅ 2026-12-29 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -211,6 +212,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `adhd-sunday-scaries-why-sunday-dread-hits-and-what-helps-guide` | ADHD Sunday scaries | time |
 | `adhd-life-admin-why-paperwork-and-bills-pile-up-and-what-helps-guide` | ADHD life admin | time |
 | `adhd-lateness-why-youre-always-late-and-what-helps-guide` | ADHD lateness | time |
+| `adhd-waiting-mode-why-you-cant-start-before-appointments-guide` | ADHD waiting mode | time |
 | `adhd-decision-fatigue-why-every-choice-feels-heavy-and-what-helps-guide` | ADHD decision fatigue | time |
 | `adhd-new-years-resolutions-why-they-fail-and-goals-that-stick-guide` | ADHD New Year's resolutions | time |
 | `adhd-resolution-ideas-small-new-year-goals-that-fit-your-brain-guide` | ADHD resolution ideas | time |

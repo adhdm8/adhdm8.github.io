@@ -127,6 +127,8 @@ If lateness is wrecking your job or relationships despite good systems, talk wit
 
 ---
 
+Some people swing the other way and lose hours waiting to leave. That's [ADHD waiting mode](/posts/adhd-waiting-mode-why-you-cant-start-before-appointments-guide).
+
 Lateness has a price beyond the awkward apology. The [ADHD tax](/posts/adhd-tax-the-hidden-costs-of-adhd-and-how-to-reduce-them-guide/) covers the money and time it quietly costs.
 
 ---
