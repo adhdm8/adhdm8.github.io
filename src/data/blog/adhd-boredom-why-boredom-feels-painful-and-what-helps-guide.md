@@ -84,6 +84,8 @@ A rough check:
 
 These can overlap, and ADHD raises the risk of both. If low mood persists for two weeks or more, talk to a doctor or mental health professional. The [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd) has an overview of ADHD and common co-occurring conditions.
 
+If the flatness has lasted for weeks, our guide to [ADHD and depression](/posts/adhd-and-depression-how-to-tell-them-apart-and-what-helps-guide) explains what to look for.
+
 ---
 
 ### What Helps With ADHD Boredom?

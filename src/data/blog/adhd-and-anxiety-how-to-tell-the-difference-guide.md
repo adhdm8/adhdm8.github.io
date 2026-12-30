@@ -76,7 +76,7 @@ Poor sleep sits in the middle of this loop. Anxiety keeps you awake, and a tired
 
 Yes, in both directions. Anxiety can look like ADHD because worry consumes attention. ADHD can look like anxiety because constant lateness and overwhelm create real stress and visible nervousness.
 
-Other conditions can also mimic or overlap with both, including depression, thyroid problems, sleep apnoea, and trauma-related conditions. This is why a thorough assessment matters. A good clinician will ask about your childhood, your history across settings, and when symptoms began, not just what you feel today.
+Other conditions can also mimic or overlap with both, including depression, thyroid problems, sleep apnoea, and trauma-related conditions. This is why a thorough assessment matters. A good clinician will ask about your childhood, your history across settings, and when symptoms began, not just what you feel today. Low mood has its own guide: [ADHD and depression](/posts/adhd-and-depression-how-to-tell-them-apart-and-what-helps-guide).
 
 ---
 
