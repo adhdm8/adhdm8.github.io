@@ -56,7 +56,7 @@ Because ADHD is a neurodevelopmental disorder, clinicians look for evidence that
 
 #### 4. The "Differential" Check
 
-This is a fancy way of saying the doctor wants to make sure nothing else is mimicking ADHD. They'll rule out things like sleep apnea, chronic anxiety, or thyroid issues to ensure you get the _right_ support.
+This is a fancy way of saying the doctor wants to make sure nothing else is mimicking ADHD. They'll rule out things like sleep apnea, chronic anxiety, or thyroid issues to ensure you get the _right_ support. Mood episodes are another thing to check, as our guide to [ADHD vs bipolar](/posts/adhd-vs-bipolar-how-to-tell-the-difference-in-adults-guide) explains.
 
 ---
 
