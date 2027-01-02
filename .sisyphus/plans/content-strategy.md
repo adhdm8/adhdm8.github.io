@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-29 · **Published posts**: 112
+> **Last reviewed**: 2027-01-02 · **Published posts**: 113
 
 ---
 
@@ -169,6 +169,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-62 | ADHD hobbies | focus | why do I start so many hobbies ADHD; ADHD hobby hopping; why do I abandon hobbies ADHD; best hobbies for ADHD adults | ✅ 2026-12-11 |
 | P2-63 | ADHD boredom | focus | why do I get bored so easily ADHD; ADHD boredom vs depression; how to cope with boredom ADHD; ADHD boredom at work | ✅ 2026-12-10 |
 | P2-64 | ADHD waiting mode | time | why can't I do anything before an appointment ADHD; ADHD waiting mode vs paralysis; how to get out of waiting mode; is waiting mode an ADHD symptom | ✅ 2026-12-29 |
+| P2-68 | ADHD symptoms in women | diagnosis | ADHD symptoms in adult women; why are ADHD symptoms missed in women; ADHD or anxiety or depression in women; how to get assessed for ADHD as a woman | ✅ 2027-01-02 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -246,6 +247,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `add-vs-adhd-whats-the-difference-explained` | ADD vs ADHD | diagnosis |
 | `audhd-adhd-and-autism-together-signs-and-what-helps-guide` | AuDHD | diagnosis |
 | `adhd-test-for-women-self-screening-guide` | ADHD test for women | diagnosis |
+| `adhd-symptoms-in-women-signs-that-get-missed-guide` | ADHD symptoms in women | diagnosis |
 | `inattentive-adhd-quiz-for-adults` | inattentive ADHD quiz | diagnosis |
 | `dr-russell-barkley-adhd-quiz-baars-bdefs-explained` | Barkley ADHD quiz (BAARS-IV) | diagnosis |
 | `adhd-public-services-hong-kong` | ADHD support Hong Kong | diagnosis |
