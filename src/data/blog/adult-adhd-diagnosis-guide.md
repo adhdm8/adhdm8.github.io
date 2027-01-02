@@ -56,11 +56,11 @@ Because ADHD is a neurodevelopmental disorder, clinicians look for evidence that
 
 #### 4. The "Differential" Check
 
-This is a fancy way of saying the doctor wants to make sure nothing else is mimicking ADHD. They'll rule out things like sleep apnea, chronic anxiety, or thyroid issues to ensure you get the _right_ support.
+This is a fancy way of saying the doctor wants to make sure nothing else is mimicking ADHD. They'll rule out things like sleep apnea, chronic anxiety, or thyroid issues to ensure you get the _right_ support. Mood episodes are another thing to check, as our guide to [ADHD vs bipolar](/posts/adhd-vs-bipolar-how-to-tell-the-difference-in-adults-guide) explains.
 
 ---
 
-> **ADHD m8 Pro-Tip: The "Evidence Folder"** 💡
+> **Pro-tip from ADHD m8:** The "Evidence Folder" 💡
 >
 > Don't walk into your appointment empty-handed! Since ADHD is often about _patterns_, bring a list of real-world examples.
 >
@@ -75,7 +75,7 @@ This is a fancy way of saying the doctor wants to make sure nothing else is mimi
 If you've tried to seek help before and felt unheard, there's a good reason for that. The system has significant blind spots.
 
 **The Masking Effect**
-Many adults—especially high-achievers—have spent years developing "masks." You might use extreme rigidity, over-scheduling, or sheer anxiety to force yourself to function. To a clinician, you might look "fine," but they don't see the massive amount of energy it takes to maintain that mask.
+Many adults—especially high-achievers—have spent years developing "masks." You might use extreme rigidity, over-scheduling, or sheer anxiety to force yourself to function. To a clinician, you might look "fine," but they don't see the massive amount of energy it takes to maintain that mask. Our guide to [high functioning ADHD](/posts/high-functioning-adhd-signs-in-adults-and-hidden-costs-guide) covers these hidden costs.
 
 **The Gender Gap**
 Historically, ADHD research was heavily skewed toward hyperactive boys. This means many women and non-binary individuals, who often present with more "inattentive" symptoms, are frequently misdiagnosed with anxiety or depression. See our [ADHD test for women](/posts/adhd-test-for-women-self-screening-guide/) for a screener built around how symptoms actually show up in women, and our [inattentive ADHD quiz](/posts/inattentive-adhd-quiz-for-adults/) for the symptoms most tests skip.
@@ -103,4 +103,4 @@ A diagnosis isn't a label meant to limit you. Think of it instead as a **user ma
 
 Once you understand _why_ your brain struggles with certain tasks, you can stop blaming your character and start building systems that actually work for your unique wiring. It's the first step toward moving from "surviving" to actually "thriving."
 
-**What's your experience with the diagnosis process? Have you hit any of these hurdles, or are you just starting to explore? Let's chat in the comments.**
+_What's your experience with the diagnosis process? Share it with us on [Instagram](https://instagram.com/adhdm8)._
