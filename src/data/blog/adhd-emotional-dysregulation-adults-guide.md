@@ -74,7 +74,7 @@ Strong feelings also thin the filter between thought and speech, which is one re
 
 ### ADHD or Something Else? Overlaps to Know About
 
-Emotional intensity can come from ADHD, anxiety, depression, trauma or several at once, so it's worth getting assessed rather than guessing. Mood swings that last for days or weeks are less typical of ADHD alone and are worth raising with a clinician.
+Emotional intensity can come from ADHD, anxiety, depression, trauma or several at once, so it's worth getting assessed rather than guessing. Mood swings that last for days or weeks are less typical of ADHD alone and are worth raising with a clinician. Our guide to [ADHD vs bipolar](/posts/adhd-vs-bipolar-how-to-tell-the-difference-in-adults-guide) explains the difference.
 
 Anxiety in particular overlaps heavily. If you're unsure which is driving your reactions, read [ADHD and anxiety: how to tell the difference](/posts/adhd-and-anxiety-how-to-tell-the-difference-guide/).
 

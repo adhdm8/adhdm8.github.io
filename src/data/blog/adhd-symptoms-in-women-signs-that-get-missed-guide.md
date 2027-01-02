@@ -103,7 +103,7 @@ ADHD, anxiety and depression can look alike, and you can have more than one at o
 - **Anxiety** often pulls attention toward worries and what might go wrong.
 - **Depression** often marks a change from your usual self, with low mood or loss of interest.
 
-These are clues, not a self-diagnosis kit. Our comparison of [ADHD and anxiety](/posts/adhd-and-anxiety-how-to-tell-the-difference-guide) goes further.
+These are clues, not a self-diagnosis kit. Our comparison of [ADHD and anxiety](/posts/adhd-and-anxiety-how-to-tell-the-difference-guide) goes further, and so does our guide to [ADHD and depression](/posts/adhd-and-depression-how-to-tell-them-apart-and-what-helps-guide).
 
 Please don't sit on low mood while waiting for an ADHD assessment. A [10-year follow-up by Hinshaw and colleagues (2012)](https://doi.org/10.1037/a0029451) found higher rates of self-injury and suicide attempts in young women who had been diagnosed with ADHD as girls, compared with those without it. If you're thinking about harming yourself, contact local emergency services or a crisis line now, or tell someone near you.
 
