@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-30 · **Published posts**: 113
+> **Last reviewed**: 2027-01-02 · **Published posts**: 114
 
 ---
 
@@ -170,6 +170,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-63 | ADHD boredom | focus | why do I get bored so easily ADHD; ADHD boredom vs depression; how to cope with boredom ADHD; ADHD boredom at work | ✅ 2026-12-10 |
 | P2-64 | ADHD waiting mode | time | why can't I do anything before an appointment ADHD; ADHD waiting mode vs paralysis; how to get out of waiting mode; is waiting mode an ADHD symptom | ✅ 2026-12-29 |
 | P2-65 | ADHD and depression | diagnosis | ADHD or depression how to tell; can ADHD medication cause depression; why do I lose interest in everything with ADHD; which to treat first ADHD or depression | ✅ 2026-12-30 |
+| P2-66 | high functioning ADHD | diagnosis | high functioning ADHD signs in adults; can smart people have ADHD; is high functioning ADHD a diagnosis; how to cope with high functioning ADHD | ✅ 2026-12-31 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -249,6 +250,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `audhd-adhd-and-autism-together-signs-and-what-helps-guide` | AuDHD | diagnosis |
 | `adhd-test-for-women-self-screening-guide` | ADHD test for women | diagnosis |
 | `inattentive-adhd-quiz-for-adults` | inattentive ADHD quiz | diagnosis |
+| `high-functioning-adhd-signs-in-adults-and-hidden-costs-guide` | high functioning ADHD | diagnosis |
 | `dr-russell-barkley-adhd-quiz-baars-bdefs-explained` | Barkley ADHD quiz (BAARS-IV) | diagnosis |
 | `adhd-public-services-hong-kong` | ADHD support Hong Kong | diagnosis |
 | `adult-adhd-assessment-hong-kong-cost-and-process` | adult ADHD assessment Hong Kong | diagnosis |
