@@ -2,7 +2,7 @@
 
 > **Single source of truth** for SEO and content planning. Replaces the old
 > `traffic-optimization.md` and per-post plan files.
-> **Last reviewed**: 2026-12-29 · **Published posts**: 112
+> **Last reviewed**: 2026-12-30 · **Published posts**: 113
 
 ---
 
@@ -169,6 +169,7 @@ starting points — confirm against GSC once P0-02 is done.
 | P2-62 | ADHD hobbies | focus | why do I start so many hobbies ADHD; ADHD hobby hopping; why do I abandon hobbies ADHD; best hobbies for ADHD adults | ✅ 2026-12-11 |
 | P2-63 | ADHD boredom | focus | why do I get bored so easily ADHD; ADHD boredom vs depression; how to cope with boredom ADHD; ADHD boredom at work | ✅ 2026-12-10 |
 | P2-64 | ADHD waiting mode | time | why can't I do anything before an appointment ADHD; ADHD waiting mode vs paralysis; how to get out of waiting mode; is waiting mode an ADHD symptom | ✅ 2026-12-29 |
+| P2-65 | ADHD and depression | diagnosis | ADHD or depression how to tell; can ADHD medication cause depression; why do I lose interest in everything with ADHD; which to treat first ADHD or depression | ✅ 2026-12-30 |
 
 **Deprioritized** (don't write unless the user asks): more pen/stationery
 reviews, generic productivity posts, parenting/children (off-audience for now).
@@ -242,6 +243,7 @@ correct them when GSC data (P0-02) shows what each post actually ranks for.
 | `fueling-the-adhd-brain-a-science-backed-guide-to-supplements` | ADHD supplements | focus |
 | `adult-adhd-diagnosis-guide` | adult ADHD diagnosis | diagnosis |
 | `adhd-and-anxiety-how-to-tell-the-difference-guide` | ADHD and anxiety | diagnosis |
+| `adhd-and-depression-how-to-tell-them-apart-and-what-helps-guide` | ADHD and depression | diagnosis |
 | `adhd-quiz-for-adults-self-screening-test` | ADHD quiz for adults | diagnosis |
 | `add-vs-adhd-whats-the-difference-explained` | ADD vs ADHD | diagnosis |
 | `audhd-adhd-and-autism-together-signs-and-what-helps-guide` | AuDHD | diagnosis |
