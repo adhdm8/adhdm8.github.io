@@ -15,6 +15,8 @@ description: "A self-test for ADHD in women that covers what standard screeners 
 
 An **ADHD test for women** needs to ask different questions than the standard adult screener, because the symptoms it's built around — visible hyperactivity, obvious impulsivity — are the ones women are least likely to display outwardly. Several large clinical reviews have found girls are referred for ADHD evaluation far less often than boys with comparable symptom burden, a gap researchers attribute primarily to _presentation_ differences, not true prevalence. The result: a generation of women who spent decades being called "spacey," "a daydreamer," or "an overachiever who's just tired," instead of being screened.
 
+For a fuller picture of daily signs and life stages, read our guide to [ADHD symptoms in women](/posts/adhd-symptoms-in-women-signs-that-get-missed-guide).
+
 This isn't a replacement for a clinical evaluation. It's a self-check built around what actually shows up in women's ADHD, so you're not measuring yourself against a checklist designed around someone else's symptoms.
 
 **ADHD m8 pro-tip:** If you've already taken a standard ADHD quiz and scored low but still feel like something doesn't add up, that's not a contradiction. It's exactly the pattern this guide is for.
